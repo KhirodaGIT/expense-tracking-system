@@ -4,7 +4,7 @@ from datetime import datetime
 import requests
 import pandas as pd
 
-API_URL = "http://localhost:8051"
+API_URL = "http://localhost:8000"
 
 def analytics_category_tab():
     col1, col2 = st.columns(2)

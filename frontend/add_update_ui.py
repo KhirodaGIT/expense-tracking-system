@@ -2,7 +2,7 @@ import streamlit as st
 from datetime import datetime
 import requests
 
-API_URL = "http://localhost:8051"
+API_URL = "http://localhost:8000"
 
 
 def add_update_tab():

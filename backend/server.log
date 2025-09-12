@@ -94,3 +94,7 @@
 2025-04-26 12:11:19,912 - db_helper - INFO - fetch_expenses_for_date called with2024-08-01
 2025-04-26 12:11:26,270 - db_helper - INFO - fetch_expenses_for_date called with2024-08-01
 2025-04-26 12:11:29,092 - db_helper - INFO - fetch_expense_summary called with start:2024-08-01,end:2024-08-05
+2025-09-10 23:04:50,704 - db_helper - INFO - fetch_expenses_for_date called with2024-08-01
+2025-09-11 21:06:02,362 - db_helper - INFO - fetch_expenses_for_date called with2024-08-01
+2025-09-11 21:06:19,192 - db_helper - INFO - fetch_expenses_for_date called with2024-08-01
+2025-09-11 21:06:21,445 - db_helper - INFO - fetch_expense_summary called with start:2024-08-01,end:2024-08-05

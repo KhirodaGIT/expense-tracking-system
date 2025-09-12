@@ -54,4 +54,4 @@ def get_analytics(date_range: DateRange):
 
     return breakdown
 
-@app.get("/ana")
+#@app.get("/ana")
